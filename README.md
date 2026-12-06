@@ -1,4 +1,4 @@
-# 🎓 CampusHub (StudentHub)
+# 🎓 CampusHub 
 
 ![Netlify](https://img.shields.io/badge/Frontend-Netlify-blue?logo=netlify)
 ![Render](https://img.shields.io/badge/Backend-Render-purple?logo=render)
@@ -22,9 +22,7 @@ A modern full-stack web platform designed for San José State University (SJSU) 
 
 ## 👥 Team
 
-- Arvin Andiappan  
 - Prabhjot Singh  
-- Rafael Caculba  
 - Ved Dabhi  
 
 Course: CMPE 131 — Software Engineering I  
